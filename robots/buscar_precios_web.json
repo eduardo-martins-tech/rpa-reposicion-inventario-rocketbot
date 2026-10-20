@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "buscar_precios_web",
+      "description": "Captura los precios de mercado en books.toscrape.com con JavaScript y los guarda en SQLite."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "buscar_precios_web expose",
+        "es": "buscar_precios_web expose",
+        "pr": "buscar_precios_web expose"
+      },
+      "description": {
+        "en": "Captura los precios de mercado en books.toscrape.com con JavaScript y los guarda en SQLite.",
+        "es": "Captura los precios de mercado en books.toscrape.com con JavaScript y los guarda en SQLite.",
+        "pr": "Captura los precios de mercado en books.toscrape.com con JavaScript y los guarda en SQLite."
+      },
+      "form": []
+    }
+  }
+}

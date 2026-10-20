@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Catalogo FICTICIO del proveedor, para el proyecto de certificacion Rocketbot BBRE 3 -->
+<catalogo proveedor="Distribuidora Paginas Ltda (ficticia)" fecha_emision="2026-10-17" moneda="GBP">
+  <producto codigo="LIB-0001">
+    <titulo>A Light in the Attic</titulo>
+    <precio>44.90</precio>
+    <plazo_dias>5</plazo_dias>
+    <stock_proveedor>120</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0002">
+    <titulo>Tipping the Velvet</titulo>
+    <precio>47.10</precio>
+    <plazo_dias>7</plazo_dias>
+    <stock_proveedor>40</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0003">
+    <titulo>Sharp Objects</titulo>
+    <precio>49.50</precio>
+    <plazo_dias>4</plazo_dias>
+    <stock_proveedor>35</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0004">
+    <titulo>Sapiens: A Brief History of Humankind</titulo>
+    <precio>46.00</precio>
+    <plazo_dias>6</plazo_dias>
+    <stock_proveedor>200</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0005">
+    <titulo>The Requiem Red</titulo>
+    <precio>20.15</precio>
+    <plazo_dias>10</plazo_dias>
+    <stock_proveedor>15</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0006">
+    <titulo>Shakespeare's Sonnets</titulo>
+    <precio>26.90</precio>
+    <plazo_dias>12</plazo_dias>
+    <stock_proveedor>8</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0007">
+    <titulo>Olio</titulo>
+    <precio>21.30</precio>
+    <plazo_dias>5</plazo_dias>
+    <stock_proveedor>60</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0008">
+    <titulo>It's Only the Himalayas</titulo>
+    <precio>39.99</precio>
+    <plazo_dias>8</plazo_dias>
+    <stock_proveedor>25</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0009">
+    <titulo>How Music Works</titulo>
+    <precio>33.10</precio>
+    <plazo_dias>6</plazo_dias>
+    <stock_proveedor>50</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0011">
+    <titulo>The Bear and the Piano</titulo>
+    <precio>32.40</precio>
+    <plazo_dias>9</plazo_dias>
+    <stock_proveedor>30</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0012">
+    <titulo>Wall and Piece</titulo>
+    <precio>38.75</precio>
+    <plazo_dias>5</plazo_dias>
+    <stock_proveedor>18</stock_proveedor>
+  </producto>
+  <producto codigo="LIB-0099">
+    <titulo>Catalogo de Ejemplo Sin Stock</titulo>
+    <precio>10.00</precio>
+    <plazo_dias>30</plazo_dias>
+    <stock_proveedor>0</stock_proveedor>
+  </producto>
+</catalogo>

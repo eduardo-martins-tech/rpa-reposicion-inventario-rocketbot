@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "leer_inventario_excel",
+      "description": "Lee el inventario de libros desde inventario.xlsx."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "leer_inventario_excel expose",
+        "es": "leer_inventario_excel expose",
+        "pr": "leer_inventario_excel expose"
+      },
+      "description": {
+        "en": "Lee el inventario de libros desde inventario.xlsx.",
+        "es": "Lee el inventario de libros desde inventario.xlsx.",
+        "pr": "Lee el inventario de libros desde inventario.xlsx."
+      },
+      "form": []
+    }
+  }
+}

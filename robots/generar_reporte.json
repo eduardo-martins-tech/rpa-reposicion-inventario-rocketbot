@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "generar_reporte",
+      "description": "Genera el reporte de pedidos en Excel."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "generar_reporte expose",
+        "es": "generar_reporte expose",
+        "pr": "generar_reporte expose"
+      },
+      "description": {
+        "en": "Genera el reporte de pedidos en Excel.",
+        "es": "Genera el reporte de pedidos en Excel.",
+        "pr": "Genera el reporte de pedidos en Excel."
+      },
+      "form": []
+    }
+  }
+}

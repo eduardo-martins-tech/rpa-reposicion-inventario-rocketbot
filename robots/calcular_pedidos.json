@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "calcular_pedidos",
+      "description": "Aplica las reglas de compra (Python) y registra los pedidos en SQLite."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "calcular_pedidos expose",
+        "es": "calcular_pedidos expose",
+        "pr": "calcular_pedidos expose"
+      },
+      "description": {
+        "en": "Aplica las reglas de compra (Python) y registra los pedidos en SQLite.",
+        "es": "Aplica las reglas de compra (Python) y registra los pedidos en SQLite.",
+        "pr": "Aplica las reglas de compra (Python) y registra los pedidos en SQLite."
+      },
+      "form": []
+    }
+  }
+}

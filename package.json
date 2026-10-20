@@ -1,0 +1,1 @@
+{"name": "MainLibreria", "description": "Robot principal: orquesta la reposici\u00c3\u00b3n de inventario de la librer\u00c3\u00ada, ejecutando los sub-robots en orden con manejo de errores.", "version": "1.0.0", "main": "MainLibreria", "author": "Eduardo Martins", "license": "MIT"}

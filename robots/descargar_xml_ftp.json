@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "descargar_xml_ftp",
+      "description": "Descarga proveedor.xml desde el servidor FTP y lee el catálogo del proveedor."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "descargar_xml_ftp expose",
+        "es": "descargar_xml_ftp expose",
+        "pr": "descargar_xml_ftp expose"
+      },
+      "description": {
+        "en": "Descarga proveedor.xml desde el servidor FTP y lee el catálogo del proveedor.",
+        "es": "Descarga proveedor.xml desde el servidor FTP y lee el catálogo del proveedor.",
+        "pr": "Descarga proveedor.xml desde el servidor FTP y lee el catálogo del proveedor."
+      },
+      "form": []
+    }
+  }
+}

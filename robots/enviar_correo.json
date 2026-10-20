@@ -1,0 +1,28 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "enviar_correo",
+      "description": "Envía el reporte por correo y registra el fin de la ejecución."
+    },
+    "vars": [],
+    "expose": {
+      "title": {
+        "en": "enviar_correo expose",
+        "es": "enviar_correo expose",
+        "pr": "enviar_correo expose"
+      },
+      "description": {
+        "en": "Envía el reporte por correo y registra el fin de la ejecución.",
+        "es": "Envía el reporte por correo y registra el fin de la ejecución.",
+        "pr": "Envía el reporte por correo y registra el fin de la ejecución."
+      },
+      "form": []
+    }
+  }
+}

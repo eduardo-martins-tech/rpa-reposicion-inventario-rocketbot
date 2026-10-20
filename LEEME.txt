@@ -1,0 +1,22 @@
+KIT DEL PROYECTO MainLibreria - CERTIFICACION ROCKETBOT BBRE 3
+==============================================================
+Todos los datos son ficticios.
+
+Carpeta en Windows: C:\robots\MainLibreria\  (copie el contenido del kit ahi)
+
+datos\inventario.xlsx              Inventario de la libreria (12 libros, 8 bajo el minimo)
+datos\proveedor.xml                Catalogo del proveedor -> va a la carpeta FTP_proveedor
+legado\sistema_legado.py           SISLIB, el "sistema legado" de consola (login OPERADOR / 1234)
+legado\generar_exe.bat             Genera sistema_legado.exe (necesita Python en Windows)
+legado\abrir_sistema_legado.bat    Abre SISLIB en la consola clasica (conhost)
+base_datos\libreria.db             Base SQLite con las 3 tablas vacias
+base_datos\crear_base.sql          Los mismos CREATE TABLE, para que el robot los ejecute
+config\Configuracion.ini           Configuracion del robot (web, ftp, legado, reglas, correo)
+scripts\python\*.py                Codigo para pegar en los comandos "Execute Python script"
+scripts\javascript\*.js            Codigo para pegar en el comando "Execute JS"
+
+Carpetas a crear: salida\  y  FTP_proveedor\ (con una copia de proveedor.xml)
+
+Resultado esperado con los datos del kit:
+  8 libros bajo el minimo -> 6 COMPRAR (ingresados en SISLIB),
+  1 REVISAR_PRECIO (LIB-0006), 1 SIN_PROVEEDOR (LIB-0010).

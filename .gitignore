@@ -1,0 +1,30 @@
+# --- Rocketbot: la base de robots NO se versiona (guarda valores de variables y claves).
+#     Los robots se versionan como JSON limpio en robots/ (python scripts\exportar_robots.py)
+robot.db
+logs/
+screenshot/
+modules/
+
+# --- Credenciales y licencia
+config/Configuracion.ini
+license.json
+.env
+
+# --- Datos generados en cada ejecucion
+base_datos/*.db
+salida/
+legado/pedidos_legado.csv
+*.log
+
+# --- Build del sistema legado (PyInstaller)
+legado/build/
+legado/dist/
+legado/*.spec
+legado/*.exe
+
+# --- Python / sistema
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+~$*.xlsx

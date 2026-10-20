@@ -1,0 +1,15 @@
+{
+  "project": {
+    "commands": [],
+    "ifs": [],
+    "modules": [],
+    "profile": {
+      "log_destination": "base_path",
+      "deactivate_log": false,
+      "log_path": null,
+      "name": "ingresar_pedidos_legado",
+      "description": "Ingresa los pedidos en el sistema legado SISLIB usando solo teclado, portapapeles y While."
+    },
+    "vars": []
+  }
+}
