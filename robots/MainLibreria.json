@@ -10,7 +10,13 @@
         "children": [
           {
             "father": "execScriptPython",
-            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
+            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
+            "index": 0,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.1",
+            "description": "Reinicia las variables de la ejecución anterior e inicia el estado en OK",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -21,15 +27,9 @@
             "mode_live": false,
             "children": [],
             "else": [],
-            "line": "1.1",
-            "description": "Reinicia las variables de la ejecución anterior e inicia el estado en OK",
             "execute": 2,
-            "index": 0,
-            "execute_debugg": 0,
-            "img": "",
             "message": "",
-            "screenshot": "",
-            "time": "0.0029633045196533203",
+            "time": "0.0026416778564453125",
             "extra": []
           },
           {
@@ -52,7 +52,9 @@
             "execute_debugg": 0,
             "img": "",
             "message": "",
-            "screenshot": ""
+            "screenshot": "",
+            "time": "0.10462307929992676",
+            "extra": []
           },
           {
             "father": "evaluateIf",
@@ -120,7 +122,132 @@
             "execute_debugg": 0,
             "img": "",
             "message": "",
-            "screenshot": ""
+            "screenshot": "",
+            "time": "0.002010345458984375",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "leer_inventario_excel",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "3f8083f0-a5a1-cde6-ae8d-9c1ef50bcfdb",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "line": "1.4",
+            "description": "Lee el inventario de libros desde Excel.",
+            "execute": 2,
+            "index": 3,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "1.6089694499969482",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "337e8243-a429-44f8-8d59-2263b8415437",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "60c73ca3-92f9-8ada-2743-c76f8e2a0e3d",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.5.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.00459742546081543",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "38de2607-a241-b716-5088-b65cd59788ab",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.5.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              },
+              {
+                "father": "execRocketBotDB",
+                "command": "leer_inventario_excel",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "d65b4317-548e-b68b-ef1b-dba14cf80780",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.5.3",
+                "description": "Lee el inventario de libros desde Excel.",
+                "execute": 2,
+                "index": 2,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": ""
+              }
+            ],
+            "else": [],
+            "line": "1.5",
+            "description": "Verifica si la lectura del inventario terminó con error.",
+            "execute": 2,
+            "index": 4,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.002012014389038086",
+            "extra": {
+              "res": "False"
+            }
           }
         ],
         "else": [
@@ -145,7 +272,9 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "description": "Registra en el log un error inesperado del robot principal."
+            "description": "Registra en el log un error inesperado del robot principal.",
+            "time": "0.003009796142578125",
+            "extra": []
           }
         ],
         "line": 1,
@@ -155,7 +284,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.0029997825622558594",
+        "time": "0.002869844436645508",
         "extra": {
           "res": true
         },
@@ -165,9 +294,37 @@
     "ifs": [
       {
         "id": "09a447ba-b849-0772-6c15-f1838cf88f67"
+      },
+      {
+        "id": "337e8243-a429-44f8-8d59-2263b8415437"
       }
     ],
-    "modules": [],
+    "modules": [
+      {
+        "name": "ControlIni",
+        "status": "Update",
+        "version": "1.3.3",
+        "last_version": "1.3.7"
+      },
+      {
+        "name": "Files",
+        "status": "Installed",
+        "version": "7.7.3",
+        "last_version": "7.7.3"
+      },
+      {
+        "name": "SQLite_",
+        "status": "Installed",
+        "version": "1.1",
+        "last_version": "1.1"
+      },
+      {
+        "name": "AdvancedExcel",
+        "status": "Installed",
+        "version": "34.43.45",
+        "last_version": "34.43.45"
+      }
+    ],
     "profile": {
       "log_destination": "base_path",
       "deactivate_log": false,
@@ -178,8 +335,132 @@
       {
         "name": "correo_clave",
         "data": "",
-        "type": "string",
+        "type": "password",
         "category": "",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "estado_ejecucion",
+        "data": "",
+        "type": "string",
+        "category": "Control",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "mensaje_error",
+        "data": "",
+        "type": "string",
+        "category": "Control",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "ruta_proyecto",
+        "data": "",
+        "type": "string",
+        "category": "Control",
+        "disabled": false
+      },
+      {
+        "name": "cfg_ftp",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "cfg_web",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "cfg_legado",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "cfg_reglas",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "cfg_correo",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "tolerancia_precio",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "paginas",
+        "data": "",
+        "type": "string",
+        "category": "Configuracion",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "id_ejecucion",
+        "data": "",
+        "type": "string",
+        "category": "Control",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "db_libreria",
+        "data": "",
+        "type": "string",
+        "category": "Control",
+        "disabled": false
+      },
+      {
+        "name": "inventario",
+        "data": "",
+        "type": "string",
+        "category": "Datos",
         "status": "0",
         "constant": false,
         "defaultValue": "",

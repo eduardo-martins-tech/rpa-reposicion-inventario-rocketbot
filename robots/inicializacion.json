@@ -11,6 +11,12 @@
           {
             "father": "setVar",
             "command": "%project_path%",
+            "index": 0,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.1",
+            "description": "Define la ruta base del proyecto (carpeta MainLibreria)",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -22,16 +28,8 @@
             "var": "ruta_proyecto",
             "children": [],
             "else": [],
-            "line": "1.1",
-            "description": "Define la ruta base del proyecto (carpeta MainLibreria)",
             "execute": 2,
-            "index": 0,
-            "execute_debugg": 0,
-            "img": "",
-            "message": "",
-            "screenshot": "",
-            "time": "0.0",
-            "extra": []
+            "message": ""
           },
           {
             "father": "module",
@@ -55,12 +53,18 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.006640195846557617",
+            "time": "0.0",
             "extra": []
           },
           {
             "father": "module",
             "command": "{\"module_name\":\"ControlIni\",\"module\":\"obtenerTodosDatos\",\"idseccion\":\"web\",\"idvar\":\"cfg_web\"}",
+            "index": 2,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.3",
+            "description": "Obtiene la sección [web] del archivo de configuración",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -72,16 +76,8 @@
             "mode_live": false,
             "children": [],
             "else": [],
-            "line": "1.3",
-            "description": "Obtiene la sección [web] del archivo de configuración",
             "execute": 2,
-            "index": 2,
-            "execute_debugg": 0,
-            "img": "",
-            "message": "",
-            "screenshot": "",
-            "time": "0.009186267852783203",
-            "extra": []
+            "message": ""
           },
           {
             "father": "module",
@@ -105,7 +101,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.004757404327392578",
+            "time": "0.004866600036621094",
             "extra": []
           },
           {
@@ -130,7 +126,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.004017829895019531",
+            "time": "0.003385305404663086",
             "extra": []
           },
           {
@@ -155,7 +151,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.004021644592285156",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -180,7 +176,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.003979206085205078",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -205,7 +201,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0",
+            "time": "0.0019636154174804688",
             "extra": []
           },
           {
@@ -254,7 +250,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.001998424530029297",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -278,7 +274,9 @@
             "execute_debugg": 0,
             "img": "",
             "message": "",
-            "screenshot": ""
+            "screenshot": "",
+            "time": "0.03573417663574219",
+            "extra": []
           },
           {
             "father": "module",
@@ -301,7 +299,9 @@
             "execute_debugg": 0,
             "img": "",
             "message": "",
-            "screenshot": ""
+            "screenshot": "",
+            "time": "0.020903587341308594",
+            "extra": []
           },
           {
             "father": "module",
@@ -324,7 +324,9 @@
             "execute_debugg": 0,
             "img": "",
             "message": "",
-            "screenshot": ""
+            "screenshot": "",
+            "time": "0.004015684127807617",
+            "extra": []
           },
           {
             "father": "module",
@@ -347,7 +349,9 @@
             "children": [],
             "else": [],
             "execute": 2,
-            "message": ""
+            "message": "",
+            "time": "0.0",
+            "extra": []
           },
           {
             "father": "module",
@@ -370,7 +374,9 @@
             "children": [],
             "else": [],
             "execute": 2,
-            "message": ""
+            "message": "",
+            "time": "0.004002094268798828",
+            "extra": []
           },
           {
             "father": "module",
@@ -393,7 +399,9 @@
             "children": [],
             "else": [],
             "execute": 2,
-            "message": ""
+            "message": "",
+            "time": "0.016173601150512695",
+            "extra": []
           }
         ],
         "else": [
@@ -474,7 +482,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.004938840866088867",
+        "time": "0.002408742904663086",
         "extra": {
           "res": true
         },
@@ -494,6 +502,12 @@
         "status": "Installed",
         "version": "7.7.3",
         "last_version": "7.7.3"
+      },
+      {
+        "name": "SQLite_",
+        "status": "Installed",
+        "version": "1.1",
+        "last_version": "1.1"
       }
     ],
     "profile": {
@@ -503,112 +517,7 @@
       "name": "inicializacion",
       "description": "Lee Configuracion.ini, genera el id de ejecución, prepara carpetas, conecta y crea las tablas en SQLite."
     },
-    "vars": [
-      {
-        "name": "ruta_proyecto",
-        "data": "",
-        "type": "string",
-        "category": "Control",
-        "disabled": false
-      },
-      {
-        "name": "cfg_ftp",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "cfg_web",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "cfg_legado",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "cfg_reglas",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "cfg_correo",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "tolerancia_precio",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "paginas",
-        "data": "",
-        "type": "string",
-        "category": "Configuración",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "id_ejecucion",
-        "data": "",
-        "type": "string",
-        "category": "Control",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "mensaje_error",
-        "data": "",
-        "type": "string",
-        "category": "Control",
-        "status": "0",
-        "constant": false,
-        "defaultValue": "",
-        "disabled": false
-      },
-      {
-        "name": "db_libreria",
-        "data": "",
-        "type": "string",
-        "category": "",
-        "disabled": false
-      }
-    ],
+    "vars": [],
     "expose": {
       "title": {
         "en": "inicializacion expose",
