@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0026416778564453125",
+            "time": "0.003129243850708008",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.10462307929992676",
+            "time": "0.09733152389526367",
             "extra": []
           },
           {
@@ -123,7 +123,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002010345458984375",
+            "time": "0.0020020008087158203",
             "extra": {
               "res": "False"
             }
@@ -149,7 +149,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.6089694499969482",
+            "time": "1.3365449905395508",
             "extra": []
           },
           {
@@ -211,28 +211,6 @@
                 "message": "",
                 "screenshot": "",
                 "extra": []
-              },
-              {
-                "father": "execRocketBotDB",
-                "command": "leer_inventario_excel",
-                "stop_onerror": false,
-                "run_onerror": false,
-                "stop_robot_onerror": false,
-                "run_onerror_robot": "",
-                "run_when": "True",
-                "id": "d65b4317-548e-b68b-ef1b-dba14cf80780",
-                "group": "scripts",
-                "mode_live": false,
-                "children": [],
-                "else": [],
-                "line": "1.5.3",
-                "description": "Lee el inventario de libros desde Excel.",
-                "execute": 2,
-                "index": 2,
-                "execute_debugg": 0,
-                "img": "",
-                "message": "",
-                "screenshot": ""
               }
             ],
             "else": [],
@@ -244,7 +222,126 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002012014389038086",
+            "time": "0.0009992122650146484",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "descargar_xml_ftp",
+            "index": 5,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.6",
+            "description": "",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "d65b4317-548e-b68b-ef1b-dba14cf80780",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "execute": 2,
+            "message": ""
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "9b7aee16-8033-ece7-685d-62e76a72ec70",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "064bdf98-a306-dd1b-c807-39345f20bb64",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.7.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.00459742546081543",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "b3667a22-8800-6173-bab4-c636ee6d19d6",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.7.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              },
+              {
+                "father": "execRocketBotDB",
+                "command": "descargar_xml_ftp",
+                "index": 2,
+                "execute_debugg": 0,
+                "img": "",
+                "screenshot": "",
+                "line": "1.7.3",
+                "description": "Lee el inventario de libros desde Excel.",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "43eca03f-1ccd-a938-717f-ed41edcbbadd",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "execute": 2,
+                "message": ""
+              }
+            ],
+            "else": [],
+            "line": "1.7",
+            "description": "Verifica si la lectura del descargar_xml_ftp terminó con error.",
+            "execute": 2,
+            "index": 6,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.0009992122650146484",
             "extra": {
               "res": "False"
             }
@@ -284,7 +381,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.002869844436645508",
+        "time": "0.0010020732879638672",
         "extra": {
           "res": true
         },
@@ -458,6 +555,16 @@
       },
       {
         "name": "inventario",
+        "data": "",
+        "type": "string",
+        "category": "Datos",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "catalogo",
         "data": "",
         "type": "string",
         "category": "Datos",
