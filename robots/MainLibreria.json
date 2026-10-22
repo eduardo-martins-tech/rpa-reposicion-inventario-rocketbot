@@ -10,7 +10,7 @@
         "children": [
           {
             "father": "execScriptPython",
-            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
+            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\", \"catalogo\", \"precios_web\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
             "index": 0,
             "execute_debugg": 0,
             "img": "",
@@ -28,9 +28,7 @@
             "children": [],
             "else": [],
             "execute": 2,
-            "message": "",
-            "time": "0.003129243850708008",
-            "extra": []
+            "message": ""
           },
           {
             "father": "execRocketBotDB",
@@ -53,7 +51,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.09733152389526367",
+            "time": "0.08918452262878418",
             "extra": []
           },
           {
@@ -123,7 +121,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0020020008087158203",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -149,7 +147,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.3365449905395508",
+            "time": "1.6255600452423096",
             "extra": []
           },
           {
@@ -222,7 +220,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0009992122650146484",
+            "time": "0.0035839080810546875",
             "extra": {
               "res": "False"
             }
@@ -235,7 +233,7 @@
             "img": "",
             "screenshot": "",
             "line": "1.6",
-            "description": "",
+            "description": "Descarga y lee el catálogo del proveedor desde el FTP.",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -247,7 +245,9 @@
             "children": [],
             "else": [],
             "execute": 2,
-            "message": ""
+            "message": "",
+            "time": "0.17093396186828613",
+            "extra": []
           },
           {
             "father": "evaluateIf",
@@ -308,28 +308,6 @@
                 "message": "",
                 "screenshot": "",
                 "extra": []
-              },
-              {
-                "father": "execRocketBotDB",
-                "command": "descargar_xml_ftp",
-                "index": 2,
-                "execute_debugg": 0,
-                "img": "",
-                "screenshot": "",
-                "line": "1.7.3",
-                "description": "Lee el inventario de libros desde Excel.",
-                "stop_onerror": false,
-                "run_onerror": false,
-                "stop_robot_onerror": false,
-                "run_onerror_robot": "",
-                "run_when": "True",
-                "id": "43eca03f-1ccd-a938-717f-ed41edcbbadd",
-                "group": "scripts",
-                "mode_live": false,
-                "children": [],
-                "else": [],
-                "execute": 2,
-                "message": ""
               }
             ],
             "else": [],
@@ -341,7 +319,106 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0009992122650146484",
+            "time": "0.002007007598876953",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "buscar_precios_web",
+            "index": 7,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.8",
+            "description": "Captura los precios de mercado y los guarda en SQLite.",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "789412d3-e166-84bd-524e-2d2084f27e39",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "execute": 2,
+            "message": "",
+            "time": "2.5897953510284424",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "edca3cc3-43a0-e2e1-ba67-fb0b2381d6cf",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "777116f1-9a3a-dc30-e61e-d610d8cb9bdb",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.9.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.00459742546081543",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "ee048b81-7c1c-e672-6b03-87fafe1f1388",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.9.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              }
+            ],
+            "else": [],
+            "line": "1.9",
+            "description": "Verifica si la captura de precios web terminó con error.",
+            "execute": 2,
+            "index": 8,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.0029969215393066406",
             "extra": {
               "res": "False"
             }
@@ -381,7 +458,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.0010020732879638672",
+        "time": "0.0025272369384765625",
         "extra": {
           "res": true
         },
@@ -420,6 +497,18 @@
         "status": "Installed",
         "version": "34.43.45",
         "last_version": "34.43.45"
+      },
+      {
+        "name": "ftp_",
+        "status": "Installed",
+        "version": "1.6.2",
+        "last_version": "1.6.2"
+      },
+      {
+        "name": "XML",
+        "status": "Installed",
+        "version": "1.1.1",
+        "last_version": "1.1.1"
       }
     ],
     "profile": {

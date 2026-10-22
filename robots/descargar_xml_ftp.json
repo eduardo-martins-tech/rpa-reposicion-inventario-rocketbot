@@ -392,7 +392,26 @@
       }
     ],
     "ifs": [],
-    "modules": [],
+    "modules": [
+      {
+        "name": "ftp_",
+        "status": "Installed",
+        "version": "1.6.2",
+        "last_version": "1.6.2"
+      },
+      {
+        "name": "XML",
+        "status": "Installed",
+        "version": "1.1.1",
+        "last_version": "1.1.1"
+      },
+      {
+        "name": "SQLite_",
+        "status": "Installed",
+        "version": "1.1",
+        "last_version": "1.1"
+      }
+    ],
     "profile": {
       "log_destination": "base_path",
       "deactivate_log": false,
