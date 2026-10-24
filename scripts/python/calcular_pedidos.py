@@ -21,6 +21,7 @@ import json
 
 def leer_var(nombre):
     """Convierte el texto de la variable de Rocketbot en objeto Python."""
+    import ast, json
     valor = GetVar(nombre)
     if not isinstance(valor, str):
         return valor
@@ -33,7 +34,7 @@ def leer_var(nombre):
 
 
 def normalizar(texto):
-    return str(texto).strip().lower().replace("’", "'").replace("‘", "'")
+    return str(texto).strip().lower().replace("\u2019", "'").replace("\u2018", "'")
 
 
 def numero(v, defecto=0.0):
@@ -64,8 +65,11 @@ for p in productos:
 # ---------- 3. Precios de la web (SQLite) ----------
 web = {}
 for fila in leer_var("precios_web") or []:
-    web[normalizar(fila["titulo"])] = numero(fila["precio"])
-
+    if isinstance(fila, dict):
+        titulo, precio = fila["titulo"], fila["precio"]
+    else:
+        titulo, precio = fila[0], fila[1]
+    web[normalizar(titulo)] = numero(precio)
 tolerancia = numero(GetVar("tolerancia_precio"), 0.05)
 
 # ---------- 4. Reglas de negocio ----------

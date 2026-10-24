@@ -616,13 +616,6 @@
         "type": "string",
         "category": "",
         "disabled": false
-      },
-      {
-        "name": "precios_web",
-        "data": "",
-        "type": "string",
-        "category": "",
-        "disabled": false
       }
     ],
     "expose": {

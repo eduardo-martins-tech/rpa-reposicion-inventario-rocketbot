@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0",
+            "time": "0.003276348114013672",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0900416374206543",
+            "time": "0.10816359519958496",
             "extra": []
           },
           {
@@ -123,7 +123,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002010345458984375",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -149,7 +149,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.6275033950805664",
+            "time": "1.8441829681396484",
             "extra": []
           },
           {
@@ -222,7 +222,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.00357818603515625",
             "extra": {
               "res": "False"
             }
@@ -248,7 +248,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.1434919834136963",
+            "time": "0.18408989906311035",
             "extra": []
           },
           {
@@ -285,7 +285,7 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.00459742546081543",
+                "time": "0.0029535293579101562",
                 "extra": []
               },
               {
@@ -321,7 +321,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.002598285675048828",
             "extra": {
               "res": "False"
             }
@@ -347,7 +347,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "8.21916651725769",
+            "time": "10.283957481384277",
             "extra": []
           },
           {
@@ -384,7 +384,7 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.00459742546081543",
+                "time": "0.002000093460083008",
                 "extra": []
               },
               {
@@ -424,6 +424,105 @@
             "extra": {
               "res": "False"
             }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "calcular_pedidos",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "468840a5-5095-a802-dee9-e5884e4a9702",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "line": "1.10",
+            "description": "Ejecuta el robot calcular_pedidos",
+            "execute": 2,
+            "index": 9,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.07362771034240723",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "fb3b9802-e455-eb51-f4b4-fef7f8705b4c",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "5f528fdf-c211-91d4-e048-fffaf53e7b3b",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.11.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.004033803939819336",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "e04befd4-5de5-a07d-d8de-5092ad281be2",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.11.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              }
+            ],
+            "else": [],
+            "line": "1.11",
+            "description": "Verifica si el cálculo de pedidos terminó con error",
+            "execute": 2,
+            "index": 10,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.003122568130493164",
+            "extra": {
+              "res": "False"
+            }
           }
         ],
         "else": [
@@ -460,7 +559,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.0040013790130615234",
+        "time": "0.001718759536743164",
         "extra": {
           "res": true
         },
@@ -656,6 +755,16 @@
       },
       {
         "name": "catalogo",
+        "data": "",
+        "type": "string",
+        "category": "Datos",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "precios_web",
         "data": "",
         "type": "string",
         "category": "Datos",
