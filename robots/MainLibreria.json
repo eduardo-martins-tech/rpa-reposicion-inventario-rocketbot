@@ -10,7 +10,7 @@
         "children": [
           {
             "father": "execScriptPython",
-            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\", \"catalogo\", \"precios_web\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
+            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\", \"catalogo\", \"precios_web\", \"pantalla_esperada\", \"pantalla_legado\", \"estado_pantalla\", \"protocolo\", \"mensaje_pantalla\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
             "index": 0,
             "execute_debugg": 0,
             "img": "",
@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.003276348114013672",
+            "time": "0.0020182132720947266",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.10816359519958496",
+            "time": "0.08851838111877441",
             "extra": []
           },
           {
@@ -149,7 +149,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.8441829681396484",
+            "time": "1.6431968212127686",
             "extra": []
           },
           {
@@ -222,7 +222,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.00357818603515625",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -248,7 +248,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.18408989906311035",
+            "time": "0.18143677711486816",
             "extra": []
           },
           {
@@ -321,7 +321,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002598285675048828",
+            "time": "0.004059791564941406",
             "extra": {
               "res": "False"
             }
@@ -347,7 +347,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "10.283957481384277",
+            "time": "9.743010520935059",
             "extra": []
           },
           {
@@ -446,7 +446,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.07362771034240723",
+            "time": "0.04013562202453613",
             "extra": []
           },
           {
@@ -519,7 +519,106 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.003122568130493164",
+            "time": "0.0020003318786621094",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "ingresar_pedidos_legado",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "44be28fe-15f6-2d9d-fa82-71f8a8708e0d",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "line": "1.12",
+            "description": "Ingresa los pedidos en el sistema legado SISLIB",
+            "execute": 2,
+            "index": 11,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.06600737571716309",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "38024160-7593-1def-ef73-5470d00f61e5",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "6f882bee-54f3-6f65-866f-2659254f1816",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.13.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.0",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "cfed0c23-8b06-1f1b-941f-71503fd23540",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.13.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              }
+            ],
+            "else": [],
+            "line": "1.13",
+            "description": "Verifica si el ingresar pedidos legado terminó con error",
+            "execute": 2,
+            "index": 12,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -559,7 +658,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.001718759536743164",
+        "time": "0.002215862274169922",
         "extra": {
           "res": true
         },
@@ -610,6 +709,24 @@
         "status": "Installed",
         "version": "1.1.1",
         "last_version": "1.1.1"
+      },
+      {
+        "name": "Windows",
+        "status": "Installed",
+        "version": "1.3.3",
+        "last_version": "1.3.3"
+      },
+      {
+        "name": "Keyboard_",
+        "status": "Installed",
+        "version": "2.0.5",
+        "last_version": "2.0.5"
+      },
+      {
+        "name": "clipboard",
+        "status": "Installed",
+        "version": "3.2.1",
+        "last_version": "3.2.1"
       }
     ],
     "profile": {
@@ -768,6 +885,56 @@
         "data": "",
         "type": "string",
         "category": "Datos",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "pantalla_esperada",
+        "data": "",
+        "type": "string",
+        "category": "Legado",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "pantalla_legado",
+        "data": "",
+        "type": "string",
+        "category": "Legado",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "estado_pantalla",
+        "data": "",
+        "type": "string",
+        "category": "Legado",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "protocolo",
+        "data": "",
+        "type": "string",
+        "category": "Legado",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "mensaje_pantalla",
+        "data": "",
+        "type": "string",
+        "category": "Legado",
         "status": "0",
         "constant": false,
         "defaultValue": "",

@@ -32,6 +32,7 @@ flowchart TD
     C --> D[4. buscar_precios_web<br/>Web + JavaScript]
     D --> E[5. calcular_pedidos<br/>Python]
     E --> F[6. ingresar_pedidos_legado<br/>Legacy: teclado + portapapeles]
+    F -. chama a cada tela .-> F2[esperar_pantalla<br/>Ctrl+A, Ctrl+C + While]
     F --> G[7. generar_reporte<br/>Excel]
     G --> H[8. enviar_correo<br/>Email]
     M -. erro em qualquer etapa .-> X[try/catch: log ERROR + alerta por e-mail]
@@ -57,7 +58,7 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 | Excel | Leitura do inventário e geração do relatório |
 | FTP | Download do catálogo do fornecedor (FileZilla Server) |
 | XML | Leitura do catálogo do fornecedor |
-| Legacy | Operação de um sistema de console só com teclado, área de transferência e While — sem reconhecimento de imagem |
+| Legacy | Operação de um sistema de console só com teclado, área de transferência e While — sem reconhecimento de imagem. O mini-robô `esperar_pantalla` copia a tela até achar a tela esperada |
 | Python | Regras de compra, montagem de SQL e leitura das telas do legado |
 | Banco de dados | SQLite com preços, pedidos e log de execução |
 | Email | Relatório final e alerta de erro |
@@ -65,7 +66,9 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 
 ## 🧩 Boas práticas aplicadas
 
-- Robô principal + sub-robôs com responsabilidade única
+- Robô principal + 8 sub-robôs com responsabilidade única, mais o mini-robô reutilizável `esperar_pantalla` (10 robôs no total)
+- **Reexecução segura:** cada pedido é marcado no banco logo após ser gravado no legado; rodar de novo no mesmo dia não duplica pedidos (`YA_INGRESADO`)
+- Validação de comandos que falham sem gerar erro (FTP, página web, tela do legado), com mensagem de erro específica
 - Configuração externa (`.ini`), sem caminhos ou parâmetros fixos no fluxo
 - Credenciais fora do código (variável do tipo password)
 - `try/catch` centralizado com alerta por e-mail
@@ -75,30 +78,26 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 ## 🗂️ Estrutura do repositório
 
 ```
-├── robots/          cada robô do Rocketbot em .json (gerado por scripts/exportar_robots.py)
+├── robots/          exports .json de cada robô do Rocketbot
 ├── scripts/
 │   ├── python/      códigos dos comandos "Execute Python script"
 │   └── javascript/  código do comando "Execute JS"
 ├── legado/          SISLIB, o sistema legado de console (Python)
 ├── base_datos/      crear_base.sql
-├── datos/           inventario.xlsx de exemplo
-├── Ftp_proveedor/   proveedor.xml (raiz do servidor FTP)
+├── datos/           inventario.xlsx e proveedor.xml de exemplo
 ├── config/          Configuracion.example.ini
 └── docs/            arquitetura, prints e vídeo
 ```
 
 ## ⚙️ Como executar
 
-1. Clone o repositório em `C:\robots\MainLibreria\` e importe no Rocketbot Studio os robôs da pasta `robots/`.
-2. Renomeie `config/Configuracion.example.ini` para `Configuracion.ini` e preencha os seus dados.
-3. Gere o sistema legado com `legado/generar_exe.bat`.
-4. Configure o FileZilla Server com a pasta `Ftp_proveedor/` como raiz.
-5. No Windows, defina o terminal padrão como **Host de Console do Windows** (necessário para o Ctrl+A do legado).
-6. Execute o `MainLibreria` pelo Rocketbot ou pelo Orchestrator.
-
-## 🔐 Segurança do repositório
-
-O `robot.db` do Rocketbot não é versionado, porque guarda os valores das variáveis. Os robôs entram no repositório como JSON pelo `scripts/exportar_robots.py`, que apaga os valores de todas as variáveis e avisa se encontrar alguma senha escrita direto num comando.
+1. Instale o Rocketbot Studio e importe os robôs da pasta `robots/`.
+2. Copie o projeto para `C:\robots\MainLibreria\`.
+3. Renomeie `config/Configuracion.example.ini` para `Configuracion.ini` e preencha os seus dados.
+4. Gere o sistema legado com `legado/generar_exe.bat`.
+5. Configure o FileZilla Server com a pasta `Ftp_proveedor/` como raiz.
+6. No Windows, defina o terminal padrão como **Host de Console do Windows** (necessário para o Ctrl+A do legado).
+7. Execute o `MainLibreria` pelo Rocketbot ou pelo Orchestrator.
 
 ## 📊 Resultado com os dados de exemplo
 
