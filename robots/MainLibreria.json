@@ -10,7 +10,7 @@
         "children": [
           {
             "father": "execScriptPython",
-            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\", \"catalogo\", \"precios_web\", \"pantalla_esperada\", \"pantalla_legado\", \"estado_pantalla\", \"protocolo\", \"mensaje_pantalla\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
+            "command": "# Reinicia las variables de la ejecución para no reutilizar valores de una ejecución anterior\nvariables = [\"ruta_proyecto\", \"cfg_web\", \"cfg_ftp\", \"cfg_legado\", \"cfg_reglas\", \"cfg_correo\",\n             \"tolerancia_precio\", \"paginas\", \"id_ejecucion\", \"mensaje_error\", \"inventario\", \"cant_inventario\", \"catalogo\", \"precios_web\", \"pantalla_esperada\", \"pantalla_legado\", \"estado_pantalla\", \"protocolo\", \"mensaje_pantalla\", \"cuerpo_correo\", \"ruta_reporte\"]\nfor nombre in variables:\n    SetVar(nombre, \"\")\nSetVar(\"estado_ejecucion\", \"OK\")",
             "index": 0,
             "execute_debugg": 0,
             "img": "",
@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0020182132720947266",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.08851838111877441",
+            "time": "0.1075143814086914",
             "extra": []
           },
           {
@@ -149,7 +149,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.6431968212127686",
+            "time": "1.5433685779571533",
             "extra": []
           },
           {
@@ -222,7 +222,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.0011019706726074219",
             "extra": {
               "res": "False"
             }
@@ -248,7 +248,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.18143677711486816",
+            "time": "0.23959922790527344",
             "extra": []
           },
           {
@@ -321,7 +321,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.004059791564941406",
+            "time": "0.011166810989379883",
             "extra": {
               "res": "False"
             }
@@ -347,7 +347,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "9.743010520935059",
+            "time": "10.001408815383911",
             "extra": []
           },
           {
@@ -446,7 +446,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.04013562202453613",
+            "time": "0.06851816177368164",
             "extra": []
           },
           {
@@ -519,7 +519,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0020003318786621094",
+            "time": "0.012323856353759766",
             "extra": {
               "res": "False"
             }
@@ -545,7 +545,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.06600737571716309",
+            "time": "27.862430334091187",
             "extra": []
           },
           {
@@ -618,7 +618,106 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.006703853607177734",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "generar_reporte",
+            "index": 13,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.14",
+            "description": "Ejecuta el robot generar_reporte",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "11e0fe76-ecc3-edf5-8645-2595f7ef7cc6",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "execute": 2,
+            "message": "",
+            "time": "1.7863664627075195",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "25ed8ca2-2a89-92f2-1f32-c34ebdbd503f",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "198f756d-3a29-0a98-a3f6-9f460bd352e2",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.15.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.0",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "48d64ee7-88ef-a306-77d9-c97dd86152de",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.15.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              }
+            ],
+            "else": [],
+            "line": "1.15",
+            "description": "Verifica si la generación del reporte terminó con error",
+            "execute": 2,
+            "index": 14,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.008748292922973633",
             "extra": {
               "res": "False"
             }
@@ -658,7 +757,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.002215862274169922",
+        "time": "0.003146648406982422",
         "extra": {
           "res": true
         },
@@ -935,6 +1034,26 @@
         "data": "",
         "type": "string",
         "category": "Legado",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "cuerpo_correo",
+        "data": "",
+        "type": "string",
+        "category": "Datos",
+        "status": "0",
+        "constant": false,
+        "defaultValue": "",
+        "disabled": false
+      },
+      {
+        "name": "ruta_reporte",
+        "data": "",
+        "type": "string",
+        "category": "Datos",
         "status": "0",
         "constant": false,
         "defaultValue": "",
