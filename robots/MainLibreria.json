@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0",
+            "time": "0.0030367374420166016",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.1075143814086914",
+            "time": "0.09710526466369629",
             "extra": []
           },
           {
@@ -89,7 +89,9 @@
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": ""
+                "screenshot": "",
+                "time": "0.009638547897338867",
+                "extra": []
               },
               {
                 "father": "stop",
@@ -111,7 +113,8 @@
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": ""
+                "screenshot": "",
+                "extra": []
               }
             ],
             "else": [],
@@ -149,7 +152,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.5433685779571533",
+            "time": "1.521939992904663",
             "extra": []
           },
           {
@@ -222,7 +225,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0011019706726074219",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -248,7 +251,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.23959922790527344",
+            "time": "0.16553187370300293",
             "extra": []
           },
           {
@@ -321,7 +324,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.011166810989379883",
+            "time": "0.0028076171875",
             "extra": {
               "res": "False"
             }
@@ -347,7 +350,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "10.001408815383911",
+            "time": "9.980693578720093",
             "extra": []
           },
           {
@@ -446,7 +449,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.06851816177368164",
+            "time": "0.0460050106048584",
             "extra": []
           },
           {
@@ -519,7 +522,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.012323856353759766",
+            "time": "0.0018982887268066406",
             "extra": {
               "res": "False"
             }
@@ -545,7 +548,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "27.862430334091187",
+            "time": "0.08039045333862305",
             "extra": []
           },
           {
@@ -611,14 +614,14 @@
             ],
             "else": [],
             "line": "1.13",
-            "description": "Verifica si el ingresar pedidos legado terminó con error",
+            "description": "Verifica si el ingreso en el sistema legado terminó con error",
             "execute": 2,
             "index": 12,
             "execute_debugg": 0,
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.006703853607177734",
+            "time": "0.00200653076171875",
             "extra": {
               "res": "False"
             }
@@ -644,7 +647,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "1.7863664627075195",
+            "time": "1.6166727542877197",
             "extra": []
           },
           {
@@ -717,7 +720,106 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.008748292922973633",
+            "time": "0.0",
+            "extra": {
+              "res": "False"
+            }
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "enviar_correo",
+            "index": 15,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.16",
+            "description": "Ejecuta el robot enviar_correo",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "e16f431e-46ad-1f8d-ba81-f2fd4256e6d6",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "execute": 2,
+            "message": "",
+            "time": "4.480879783630371",
+            "extra": []
+          },
+          {
+            "father": "evaluateIf",
+            "command": "\"{estado_ejecucion}\" == \"ERROR\"",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "383c2716-55c7-9300-37d9-a0e0d0b25725",
+            "group": "logic",
+            "mode_live": false,
+            "children": [
+              {
+                "father": "log_message",
+                "command": "Proceso detenido: {mensaje_error}",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "option": "error",
+                "id": "d0512d99-4eab-7850-224b-951bf597f570",
+                "group": "system",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.17.1",
+                "description": "Registra en el log el motivo de la detención del proceso.",
+                "execute": 2,
+                "index": 0,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "time": "0.0030059814453125",
+                "extra": []
+              },
+              {
+                "father": "stop",
+                "command": "",
+                "stop_onerror": false,
+                "run_onerror": false,
+                "stop_robot_onerror": false,
+                "run_onerror_robot": "",
+                "run_when": "True",
+                "id": "5b8ce8ab-1143-76f4-eb7f-ea68dc7737ce",
+                "group": "scripts",
+                "mode_live": false,
+                "children": [],
+                "else": [],
+                "line": "1.17.2",
+                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "execute": 2,
+                "index": 1,
+                "execute_debugg": 0,
+                "img": "",
+                "message": "",
+                "screenshot": "",
+                "extra": []
+              }
+            ],
+            "else": [],
+            "line": "1.17",
+            "description": "Verifica si el envío del correo terminó con error",
+            "execute": 2,
+            "index": 16,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.002008676528930664",
             "extra": {
               "res": "False"
             }
@@ -757,7 +859,7 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.003146648406982422",
+        "time": "0.0030303001403808594",
         "extra": {
           "res": true
         },
