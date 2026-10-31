@@ -35,7 +35,7 @@ flowchart TD
     F -. chama a cada tela .-> F2[esperar_pantalla<br/>Ctrl+A, Ctrl+C + While]
     F --> G[7. generar_reporte<br/>Excel]
     G --> H[8. enviar_correo<br/>Email]
-    M -. erro em qualquer etapa .-> X[try/catch: log ERROR + alerta por e-mail]
+    M -. erro em qualquer etapa .-> X[Catch do Main: log + enviar_alerta<br/>e-mail com o motivo do erro]
 ```
 
 ## 🧠 Regras de negócio
@@ -55,23 +55,25 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 | --- | --- |
 | Web | Navegação no catálogo [books.toscrape.com](https://books.toscrape.com) (site feito para automação) |
 | JavaScript | Extração de título, preço e disponibilidade direto do DOM |
-| Excel | Leitura do inventário e geração do relatório |
+| Excel | Leitura do inventário e geração do relatório a partir de uma planilha modelo |
 | FTP | Download do catálogo do fornecedor (FileZilla Server) |
 | XML | Leitura do catálogo do fornecedor |
 | Legacy | Operação de um sistema de console só com teclado, área de transferência e While — sem reconhecimento de imagem. O mini-robô `esperar_pantalla` copia a tela até achar a tela esperada |
 | Python | Regras de compra, montagem de SQL e leitura das telas do legado |
 | Banco de dados | SQLite com preços, pedidos e log de execução |
-| Email | Relatório final e alerta de erro |
+| Email | Relatório final com o Excel anexo e alerta automático quando o processo falha |
 | Orchestrator | Execução pelo Rocketbot Orchestrator Center (ROC) |
 
 ## 🧩 Boas práticas aplicadas
 
-- Robô principal + 8 sub-robôs com responsabilidade única, mais o mini-robô reutilizável `esperar_pantalla` (10 robôs no total)
+- Robô principal + 8 sub-robôs com responsabilidade única, mais dois mini-robôs reutilizáveis: `esperar_pantalla` e `enviar_alerta` (11 robôs no total)
 - **Reexecução segura:** cada pedido é marcado no banco logo após ser gravado no legado; rodar de novo no mesmo dia não duplica pedidos (`YA_INGRESADO`)
 - Validação de comandos que falham sem gerar erro (FTP, página web, tela do legado), com mensagem de erro específica
 - Configuração externa (`.ini`), sem caminhos ou parâmetros fixos no fluxo
 - Credenciais fora do código (variável do tipo password)
-- `try/catch` centralizado com alerta por e-mail
+- `try/catch` em cada robô e tratamento centralizado no Main: qualquer falha dispara um e-mail de alerta com o motivo exato
+- Validação de escrita no banco: o módulo SQLite falha em silêncio, então o robô lê de volta o registro e para se nada foi gravado
+- Layout do relatório separado do robô (planilha modelo em `datos/plantilla_reporte.xlsx`)
 - Log de execução no banco, com identificador por execução
 - Descrição em todos os comandos
 
@@ -84,7 +86,7 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 │   └── javascript/  código do comando "Execute JS"
 ├── legado/          SISLIB, o sistema legado de console (Python)
 ├── base_datos/      crear_base.sql
-├── datos/           inventario.xlsx e proveedor.xml de exemplo
+├── datos/           inventario.xlsx, proveedor.xml e plantilla_reporte.xlsx
 ├── config/          Configuracion.example.ini
 └── docs/            arquitetura, prints e vídeo
 ```
@@ -101,17 +103,19 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 
 ## 📊 Resultado com os dados de exemplo
 
-8 livros abaixo do mínimo → 6 pedidos lançados no sistema legado, 1 para revisão de preço e 1 sem fornecedor, com relatório em Excel enviado por e-mail.
+8 livros abaixo do mínimo → 6 pedidos lançados no sistema legado (total GBP 2.858,53), 1 para revisão de preço e 1 sem fornecedor, com relatório em Excel enviado por e-mail.
+
+Testes de erro realizados: servidor FTP fora do ar, página web que não carrega, tela do legado não encontrada e banco de dados sem gravar. Em todos, o robô para com uma mensagem específica e envia o alerta por e-mail.
 
 <!-- Inserir prints: tabela pedidos, relatório Excel, e-mail recebido -->
 
 ## 🚀 Status
 
-🚧 Em desenvolvimento — projeto de certificação Rocketbot BBRE 3.
+✅ Robôs concluídos e testados de ponta a ponta. Próxima etapa: execução pelo Rocketbot Orchestrator e entrega da certificação BBRE 3.
 
 ## 🇪🇸 Resumen en español
 
-Robot de reposición de inventario de una librería ficticia, desarrollado en Rocketbot para la certificación BBRE 3. Integra Web, JavaScript, Excel, FTP, XML, sistema legado (sin imágenes), Python, SQLite, correo y Orchestrator, con arquitectura de robot principal y sub-robots, configuración externa y manejo de errores centralizado.
+Robot de reposición de inventario de una librería ficticia, desarrollado en Rocketbot para la certificación BBRE 3. Integra Web, JavaScript, Excel, FTP, XML, sistema legado (sin imágenes), Python, SQLite, correo y Orchestrator, con arquitectura de robot principal y sub-robots, configuración externa, reejecución segura y manejo de errores centralizado con alerta por correo.
 
 ## 👤 Autor
 

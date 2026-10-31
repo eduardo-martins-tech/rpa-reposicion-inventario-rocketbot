@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.0030367374420166016",
+            "time": "0.003929615020751953",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.09710526466369629",
+            "time": "0.09850311279296875",
             "extra": []
           },
           {
@@ -94,27 +94,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "ad2b7299-4297-a23f-2934-e9ea5c6a918c",
+                "id": "54306bb8-f94a-959c-556e-2e0ee5f78a99",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.3.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -152,7 +151,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "1.521939992904663",
+            "time": "1.4357383251190186",
             "extra": []
           },
           {
@@ -193,27 +192,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "38de2607-a241-b716-5088-b65cd59788ab",
+                "id": "f83d7615-45bb-b9b6-1112-60f6d1abf60e",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.5.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -251,7 +249,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.16553187370300293",
+            "time": "2.074082851409912",
             "extra": []
           },
           {
@@ -288,45 +286,46 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.0029535293579101562",
+                "time": "0.003142118453979492",
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "b3667a22-8800-6173-bab4-c636ee6d19d6",
+                "id": "dc3b4527-5ff0-0c5e-647c-9cfcee223099",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.7.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
                 "screenshot": "",
+                "time": "0.002011537551879883",
                 "extra": []
               }
             ],
             "else": [],
             "line": "1.7",
-            "description": "Verifica si la lectura del descargar_xml_ftp terminó con error.",
+            "description": "Verifica si la descarga del catálogo terminó con error.",
             "execute": 2,
             "index": 6,
             "execute_debugg": 0,
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0028076171875",
+            "time": "0.002585172653198242",
             "extra": {
-              "res": "False"
+              "res": "True"
             }
           },
           {
@@ -350,7 +349,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "9.980693578720093",
+            "time": "9.99335241317749",
             "extra": []
           },
           {
@@ -391,27 +390,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "ee048b81-7c1c-e672-6b03-87fafe1f1388",
+                "id": "1336f1ba-c4a7-6a06-c2ba-0536aeb2222f",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.9.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -449,7 +447,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0460050106048584",
+            "time": "0.04005861282348633",
             "extra": []
           },
           {
@@ -490,27 +488,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "e04befd4-5de5-a07d-d8de-5092ad281be2",
+                "id": "47612e85-c7a5-bdaf-5dbb-af464cfe773c",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.11.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -522,7 +519,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0018982887268066406",
+            "time": "0.001001596450805664",
             "extra": {
               "res": "False"
             }
@@ -548,7 +545,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.08039045333862305",
+            "time": "0.05959129333496094",
             "extra": []
           },
           {
@@ -589,27 +586,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "cfed0c23-8b06-1f1b-941f-71503fd23540",
+                "id": "f549a005-45a6-de98-2468-e6e547224e3c",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.13.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -621,7 +617,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.00200653076171875",
+            "time": "0.001985311508178711",
             "extra": {
               "res": "False"
             }
@@ -647,7 +643,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "1.6166727542877197",
+            "time": "1.487668514251709",
             "extra": []
           },
           {
@@ -688,27 +684,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "48d64ee7-88ef-a306-77d9-c97dd86152de",
+                "id": "9441f3c7-4bff-9574-6662-2cbc17564c66",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.15.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -720,7 +715,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.0005955696105957031",
             "extra": {
               "res": "False"
             }
@@ -746,7 +741,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "4.480879783630371",
+            "time": "6.442243337631226",
             "extra": []
           },
           {
@@ -787,27 +782,26 @@
                 "extra": []
               },
               {
-                "father": "stop",
-                "command": "",
+                "father": "execScriptPython",
+                "command": "raise Exception(GetVar(\"mensaje_error\"))",
                 "stop_onerror": false,
                 "run_onerror": false,
                 "stop_robot_onerror": false,
                 "run_onerror_robot": "",
                 "run_when": "True",
-                "id": "5b8ce8ab-1143-76f4-eb7f-ea68dc7737ce",
+                "id": "135779d1-866a-1311-fe8a-187277397316",
                 "group": "scripts",
                 "mode_live": false,
                 "children": [],
                 "else": [],
                 "line": "1.17.2",
-                "description": "Detiene el robot principal para no continuar con datos incompletos.",
+                "description": "Envía el error al Catch del robot principal para enviar la alerta.",
                 "execute": 2,
                 "index": 1,
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": "",
-                "extra": []
+                "screenshot": ""
               }
             ],
             "else": [],
@@ -819,7 +813,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002008676528930664",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -827,8 +821,38 @@
         ],
         "else": [
           {
+            "father": "execScriptPython",
+            "command": "   if not GetVar(\"mensaje_error\"):\n       SetVar(\"mensaje_error\", \"Error inesperado en MainLibreria\")",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "92ecb412-cc1f-4eb3-858d-b83cdf11aacb",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "line": "1.1",
+            "description": "Define un mensaje genérico si el error no tiene uno específico",
+            "execute": 2,
+            "index": 0,
+            "execute_debugg": 0,
+            "img": "",
+            "message": "",
+            "screenshot": "",
+            "time": "0.002009153366088867",
+            "extra": []
+          },
+          {
             "father": "log_message",
-            "command": "Error inesperado en MainLibreria",
+            "command": "Proceso finalizado con error: {mensaje_error}.",
+            "index": 1,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.2",
+            "description": "Registra en el log el error que detuvo el proceso.",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -840,15 +864,33 @@
             "mode_live": false,
             "children": [],
             "else": [],
-            "line": "1.1",
             "execute": 2,
-            "index": 0,
+            "message": "",
+            "time": "0.004385471343994141",
+            "extra": []
+          },
+          {
+            "father": "execRocketBotDB",
+            "command": "enviar_alerta",
+            "stop_onerror": false,
+            "run_onerror": false,
+            "stop_robot_onerror": false,
+            "run_onerror_robot": "",
+            "run_when": "True",
+            "id": "e644575a-1854-5c78-49f4-72152a0aefda",
+            "group": "scripts",
+            "mode_live": false,
+            "children": [],
+            "else": [],
+            "line": "1.3",
+            "description": "Envía el correo de alerta con el motivo del error",
+            "execute": 2,
+            "index": 2,
             "execute_debugg": 0,
             "img": "",
             "message": "",
             "screenshot": "",
-            "description": "Registra en el log un error inesperado del robot principal.",
-            "time": "0.003009796142578125",
+            "time": "5.125443458557129",
             "extra": []
           }
         ],
@@ -859,9 +901,9 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.0030303001403808594",
+        "time": "0.0",
         "extra": {
-          "res": true
+          "res": false
         },
         "description": "Controla errores inesperados en la ejecución del robot principal"
       }
