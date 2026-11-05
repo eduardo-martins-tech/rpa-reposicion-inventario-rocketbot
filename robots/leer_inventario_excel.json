@@ -56,7 +56,13 @@
           },
           {
             "father": "module",
-            "command": "{\"module_name\":\"AdvancedExcel\",\"module\":\"CloseExcel\",\"id\":\"inventario\"}",
+            "command": "{\"module_name\":\"AdvancedExcel\",\"module\":\"CloseExcel\",\"kill_app\":true,\"id\":\"inventario\"}",
+            "index": 2,
+            "execute_debugg": 0,
+            "img": "",
+            "screenshot": "",
+            "line": "1.3",
+            "description": "Cierra el archivo de inventario.",
             "stop_onerror": false,
             "run_onerror": false,
             "stop_robot_onerror": false,
@@ -68,14 +74,8 @@
             "mode_live": false,
             "children": [],
             "else": [],
-            "line": "1.3",
-            "description": "Cierra el archivo de inventario.",
             "execute": 2,
-            "index": 2,
-            "execute_debugg": 0,
-            "img": "",
-            "message": "",
-            "screenshot": ""
+            "message": ""
           },
           {
             "father": "execScriptPython",

@@ -75,6 +75,7 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 - Validação de escrita no banco: o módulo SQLite falha em silêncio, então o robô lê de volta o registro e para se nada foi gravado
 - Layout do relatório separado do robô (planilha modelo em `datos/plantilla_reporte.xlsx`)
 - Log de execução no banco, com identificador por execução
+- Excel fechado por completo ao final de cada uso (sem processos acumulados em execuções seguidas)
 - Descrição em todos os comandos
 
 ## 🗂️ Estrutura do repositório
@@ -95,11 +96,11 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 
 1. Instale o Rocketbot Studio e importe os robôs da pasta `robots/`.
 2. Copie o projeto para `C:\robots\MainLibreria\`.
-3. Renomeie `config/Configuracion.example.ini` para `Configuracion.ini` e preencha os seus dados.
+3. Renomeie `config/Configuracion.example.ini` para `Configuracion.ini` e preencha os seus dados. A senha de app do e-mail vai na variável `correo_clave` (tipo password) do `MainLibreria`, nunca no `.ini`.
 4. Gere o sistema legado com `legado/generar_exe.bat`.
 5. Configure o FileZilla Server com a pasta `Ftp_proveedor/` como raiz.
 6. No Windows, defina o terminal padrão como **Host de Console do Windows** (necessário para o Ctrl+A do legado).
-7. Execute o `MainLibreria` pelo Rocketbot ou pelo Orchestrator.
+7. Execute o `MainLibreria` pelo Rocketbot ou pelo Orchestrator. Pelo ROC, o robô roda a partir de uma cópia do `robot.db`; o `inicializacion` localiza a pasta do projeto em `C:\robots\MainLibreria` quando não encontra o `.ini` na pasta da cópia.
 
 ## 📊 Resultado com os dados de exemplo
 
@@ -111,7 +112,7 @@ Testes de erro realizados: servidor FTP fora do ar, página web que não carrega
 
 ## 🚀 Status
 
-✅ Robôs concluídos e testados de ponta a ponta. Próxima etapa: execução pelo Rocketbot Orchestrator e entrega da certificação BBRE 3.
+✅ Robôs concluídos, testados de ponta a ponta e executados pelo Rocketbot Orchestrator (ROC). Próxima etapa: entrega da certificação BBRE 3.
 
 ## 🇪🇸 Resumen en español
 
