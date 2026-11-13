@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.005219936370849609",
+            "time": "0.004024028778076172",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.186570405960083",
+            "time": "0.1058652400970459",
             "extra": []
           },
           {
@@ -90,7 +90,7 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.009638547897338867",
+                "time": "0.0020012855529785156",
                 "extra": []
               },
               {
@@ -113,7 +113,9 @@
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": ""
+                "screenshot": "",
+                "time": "0.004669666290283203",
+                "extra": []
               }
             ],
             "else": [],
@@ -125,7 +127,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.001998424530029297",
+            "time": "0.0019943714141845703",
             "extra": {
               "res": "False"
             }
@@ -151,7 +153,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "2.1821091175079346",
+            "time": "0.0363161563873291",
             "extra": []
           },
           {
@@ -188,7 +190,7 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.00459742546081543",
+                "time": "0.002009153366088867",
                 "extra": []
               },
               {
@@ -211,7 +213,9 @@
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": ""
+                "screenshot": "",
+                "time": "0.006969928741455078",
+                "extra": []
               }
             ],
             "else": [],
@@ -223,9 +227,9 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.0009963512420654297",
             "extra": {
-              "res": "False"
+              "res": "True"
             }
           },
           {
@@ -249,7 +253,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.27227187156677246",
+            "time": "0.22946977615356445",
             "extra": []
           },
           {
@@ -323,7 +327,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0010023117065429688",
+            "time": "0.008589744567871094",
             "extra": {
               "res": "False"
             }
@@ -349,7 +353,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "5.916097164154053",
+            "time": "5.6724443435668945",
             "extra": []
           },
           {
@@ -447,7 +451,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.04416608810424805",
+            "time": "0.03589224815368652",
             "extra": []
           },
           {
@@ -519,7 +523,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0020151138305664062",
+            "time": "0.0020706653594970703",
             "extra": {
               "res": "False"
             }
@@ -545,7 +549,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "27.30963659286499",
+            "time": "0.038983821868896484",
             "extra": []
           },
           {
@@ -617,7 +621,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0010318756103515625",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -643,7 +647,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "1.6012294292449951",
+            "time": "0.02635502815246582",
             "extra": []
           },
           {
@@ -680,7 +684,7 @@
                 "img": "",
                 "message": "",
                 "screenshot": "",
-                "time": "0.0",
+                "time": "0.002009868621826172",
                 "extra": []
               },
               {
@@ -703,7 +707,9 @@
                 "execute_debugg": 0,
                 "img": "",
                 "message": "",
-                "screenshot": ""
+                "screenshot": "",
+                "time": "0.0",
+                "extra": []
               }
             ],
             "else": [],
@@ -717,7 +723,7 @@
             "screenshot": "",
             "time": "0.0",
             "extra": {
-              "res": "False"
+              "res": "True"
             }
           },
           {
@@ -741,7 +747,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "5.0933568477630615",
+            "time": "3.7804746627807617",
             "extra": []
           },
           {
@@ -813,7 +819,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.00200653076171875",
             "extra": {
               "res": "False"
             }
@@ -841,7 +847,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.002009153366088867",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -866,7 +872,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.004385471343994141",
+            "time": "0.00189208984375",
             "extra": []
           },
           {
@@ -890,7 +896,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "5.125443458557129",
+            "time": "4.67657208442688",
             "extra": []
           }
         ],
@@ -901,9 +907,9 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.003281831741333008",
+        "time": "0.0030007362365722656",
         "extra": {
-          "res": true
+          "res": false
         },
         "description": "Controla errores inesperados en la ejecución del robot principal"
       }
@@ -937,9 +943,9 @@
       },
       {
         "name": "AdvancedExcel",
-        "status": "Installed",
+        "status": "Update",
         "version": "34.43.45",
-        "last_version": "34.43.45"
+        "last_version": "34.43.46"
       },
       {
         "name": "ftp_",
