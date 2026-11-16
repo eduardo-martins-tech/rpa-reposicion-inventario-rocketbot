@@ -29,7 +29,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.004024028778076172",
+            "time": "0.0",
             "extra": []
           },
           {
@@ -53,7 +53,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.1058652400970459",
+            "time": "0.1983494758605957",
             "extra": []
           },
           {
@@ -127,7 +127,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0019943714141845703",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -153,7 +153,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0363161563873291",
+            "time": "3.131138324737549",
             "extra": []
           },
           {
@@ -227,9 +227,9 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0009963512420654297",
+            "time": "0.0",
             "extra": {
-              "res": "True"
+              "res": "False"
             }
           },
           {
@@ -253,7 +253,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.22946977615356445",
+            "time": "0.19831013679504395",
             "extra": []
           },
           {
@@ -327,7 +327,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.008589744567871094",
+            "time": "0.0019965171813964844",
             "extra": {
               "res": "False"
             }
@@ -353,7 +353,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "5.6724443435668945",
+            "time": "6.890052318572998",
             "extra": []
           },
           {
@@ -425,7 +425,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.0023012161254882812",
             "extra": {
               "res": "False"
             }
@@ -451,7 +451,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.03589224815368652",
+            "time": "0.029164791107177734",
             "extra": []
           },
           {
@@ -523,7 +523,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0020706653594970703",
+            "time": "0.0018863677978515625",
             "extra": {
               "res": "False"
             }
@@ -549,7 +549,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.038983821868896484",
+            "time": "26.55017638206482",
             "extra": []
           },
           {
@@ -621,7 +621,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.0",
+            "time": "0.001001596450805664",
             "extra": {
               "res": "False"
             }
@@ -647,7 +647,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "0.02635502815246582",
+            "time": "1.6629142761230469",
             "extra": []
           },
           {
@@ -723,7 +723,7 @@
             "screenshot": "",
             "time": "0.0",
             "extra": {
-              "res": "True"
+              "res": "False"
             }
           },
           {
@@ -747,7 +747,7 @@
             "else": [],
             "execute": 2,
             "message": "",
-            "time": "3.7804746627807617",
+            "time": "5.725298643112183",
             "extra": []
           },
           {
@@ -819,7 +819,7 @@
             "img": "",
             "message": "",
             "screenshot": "",
-            "time": "0.00200653076171875",
+            "time": "0.0",
             "extra": {
               "res": "False"
             }
@@ -907,9 +907,9 @@
         "img": "",
         "message": "",
         "screenshot": "",
-        "time": "0.0030007362365722656",
+        "time": "0.009000778198242188",
         "extra": {
-          "res": false
+          "res": true
         },
         "description": "Controla errores inesperados en la ejecución del robot principal"
       }
