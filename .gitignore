@@ -1,6 +1,7 @@
 # --- Rocketbot: la base de robots NO se versiona (guarda valores de variables y claves).
 #     Los robots se versionan como JSON limpio en robots/ (python scripts\exportar_robots.py)
 robot.db
+*.db
 logs/
 screenshot/
 modules/

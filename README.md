@@ -1,6 +1,8 @@
 # 🤖 RPA – Reposição de Estoque com Rocketbot
 
-Automação de ponta a ponta do processo de reposição de estoque de uma livraria fictícia, desenvolvida com **Rocketbot** e projeto da certificação **BBRE 3 (Bot Builder Rocketbot Expert – Nível 3)**.
+Automação de ponta a ponta do processo de reposição de estoque de uma livraria fictícia, desenvolvida com **Rocketbot** e projeto aprovado na certificação **BBRE 3 (Bot Builder Rocketbot Expert – Nível 3)**.
+
+![Certificação](https://img.shields.io/badge/Rocketbot-BBRE%203%20certificado-c8102e) ![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-2e7d32)
 
 O robô identifica livros abaixo do estoque mínimo, pesquisa o preço de mercado na web, compara com o catálogo do fornecedor recebido via FTP, lança os pedidos num sistema legado de console, registra tudo em banco de dados e envia um relatório por e-mail — executado pelo **Rocketbot Orchestrator**.
 
@@ -8,9 +10,6 @@ O robô identifica livros abaixo do estoque mínimo, pesquisa o preço de mercad
 
 <!-- Substituir pelo GIF do robô em execução -->
 <!-- ![Robô em execução](docs/demo.gif) -->
-
-<!-- Depois da aprovação: selo da certificação -->
-<!-- ![BBRE 3](docs/badge_bbre3.png) -->
 
 ---
 
@@ -68,7 +67,8 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 
 - Robô principal + 8 sub-robôs com responsabilidade única, mais dois mini-robôs reutilizáveis: `esperar_pantalla` e `enviar_alerta` (11 robôs no total)
 - **Reexecução segura:** cada pedido é marcado no banco logo após ser gravado no legado; rodar de novo no mesmo dia não duplica pedidos (`YA_INGRESADO`)
-- Validação de comandos que falham sem gerar erro (FTP, página web, tela do legado), com mensagem de erro específica
+- Validação de todos os comandos que retornam resultado, sempre com um IF logo em seguida e mensagem de erro específica: conexão com o banco (arquivo existe + conexão aberta), abertura do Excel (resultado do "Abrir sin alertas"), conexão FTP, carregamento da página web e tela do legado
+- Validação do guardado do relatório: o robô reabre o arquivo salvo e confere a última linha escrita
 - Configuração externa (`.ini`), sem caminhos ou parâmetros fixos no fluxo
 - Credenciais fora do código (variável do tipo password)
 - `try/catch` em cada robô e tratamento centralizado no Main: qualquer falha dispara um e-mail de alerta com o motivo exato
@@ -88,8 +88,7 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 ├── legado/          SISLIB, o sistema legado de console (Python)
 ├── base_datos/      crear_base.sql
 ├── datos/           inventario.xlsx, proveedor.xml e plantilla_reporte.xlsx
-├── config/          Configuracion.example.ini
-└── docs/            arquitetura, prints e vídeo
+└── config/          Configuracion.example.ini
 ```
 
 ## ⚙️ Como executar
@@ -106,17 +105,17 @@ Quantidade pedida = estoque máximo − estoque atual. A tolerância de preço f
 
 8 livros abaixo do mínimo → 6 pedidos lançados no sistema legado (total GBP 2.858,53), 1 para revisão de preço e 1 sem fornecedor, com relatório em Excel enviado por e-mail.
 
-Testes de erro realizados: servidor FTP fora do ar, página web que não carrega, tela do legado não encontrada e banco de dados sem gravar. Em todos, o robô para com uma mensagem específica e envia o alerta por e-mail.
+Testes de erro realizados: servidor FTP fora do ar, página web que não carrega, tela do legado não encontrada, banco de dados inexistente, banco sem gravar, inventário inexistente e relatório não criado. Em todos, o robô para com uma mensagem específica e envia o alerta por e-mail.
 
 <!-- Inserir prints: tabela pedidos, relatório Excel, e-mail recebido -->
 
 ## 🚀 Status
 
-✅ Robôs concluídos, testados de ponta a ponta e executados pelo Rocketbot Orchestrator (ROC). Próxima etapa: entrega da certificação BBRE 3.
+✅ **Concluído.** Projeto aprovado na certificação **Bot Builder Rocketbot Expert – Level 3**, emitida pela Rocketbot em 27/11/2026. Robôs testados de ponta a ponta e executados pelo Rocketbot Orchestrator (ROC).
 
 ## 🇪🇸 Resumen en español
 
-Robot de reposición de inventario de una librería ficticia, desarrollado en Rocketbot para la certificación BBRE 3. Integra Web, JavaScript, Excel, FTP, XML, sistema legado (sin imágenes), Python, SQLite, correo y Orchestrator, con arquitectura de robot principal y sub-robots, configuración externa, reejecución segura y manejo de errores centralizado con alerta por correo.
+Robot de reposición de inventario de una librería ficticia, desarrollado en Rocketbot para la certificación BBRE 3. Integra Web, JavaScript, Excel, FTP, XML, sistema legado (sin imágenes), Python, SQLite, correo y Orchestrator, con arquitectura de robot principal y sub-robots, configuración externa, reejecución segura, validación de cada apertura y conexión, y manejo de errores centralizado con alerta por correo. Proyecto aprobado en la certificación BBRE 3 (27/11/2026).
 
 ## 👤 Autor
 

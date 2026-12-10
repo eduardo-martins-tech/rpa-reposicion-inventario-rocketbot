@@ -8,7 +8,8 @@ exportar_robots.py - Exporta los robots de robot.db a robots/<nombre>.json
 - Genera JSON legible, ideal para versionar en GitHub.
 
 Uso (desde la carpeta del proyecto):
-    python scripts\\exportar_robots.py
+    python scripts\\exportar_robots.py                  (lee robot.db)
+    python scripts\\exportar_robots.py robot_final.db   (lee otra base)
 """
 import base64
 import json
@@ -17,7 +18,7 @@ import sqlite3
 import sys
 
 CARPETA = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(CARPETA, "robot.db")
+DB = os.path.join(CARPETA, sys.argv[1] if len(sys.argv) > 1 else "robot.db")
 SALIDA = os.path.join(CARPETA, "robots")
 
 
@@ -62,7 +63,7 @@ def buscar_claves_escritas(nodo, nombre_robot, hallazgos):
 
 def main():
     if not os.path.exists(DB):
-        sys.exit("No se encontro robot.db en " + CARPETA)
+        sys.exit("No se encontro " + DB)
     os.makedirs(SALIDA, exist_ok=True)
     con = sqlite3.connect(DB)
     filas = con.execute(
