@@ -2,7 +2,7 @@
 
 Automação de ponta a ponta do processo de reposição de estoque de uma livraria fictícia, desenvolvida com **Rocketbot** e projeto aprovado na certificação **BBRE 3 (Bot Builder Rocketbot Expert – Nível 3)**.
 
-![Certificação](https://img.shields.io/badge/Rocketbot-BBRE%203%20certificado-c8102e) ![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-2e7d32)
+[![Certificação](https://img.shields.io/badge/Rocketbot-BBRE%203%20certificado-c8102e)](https://certificate.rocketbot.co/validate/?token=fee75ba6-08d1-f0ca-6f1a-2501f38c6862) ![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-2e7d32)
 
 O robô identifica livros abaixo do estoque mínimo, pesquisa o preço de mercado na web, compara com o catálogo do fornecedor recebido via FTP, lança os pedidos num sistema legado de console, registra tudo em banco de dados e envia um relatório por e-mail — executado pelo **Rocketbot Orchestrator**.
 
@@ -111,7 +111,7 @@ Testes de erro realizados: servidor FTP fora do ar, página web que não carrega
 
 ## 🚀 Status
 
-✅ **Concluído.** Projeto aprovado na certificação **Bot Builder Rocketbot Expert – Level 3**, emitida pela Rocketbot em 27/11/2026. Robôs testados de ponta a ponta e executados pelo Rocketbot Orchestrator (ROC).
+✅ **Concluído.** Projeto aprovado na certificação **Bot Builder Rocketbot Expert – Level 3**, emitida pela Rocketbot em 27/11/2026 ([validar certificado](https://certificate.rocketbot.co/validate/?token=fee75ba6-08d1-f0ca-6f1a-2501f38c6862)). Robôs testados de ponta a ponta e executados pelo Rocketbot Orchestrator (ROC).
 
 ## 🇪🇸 Resumen en español
 
