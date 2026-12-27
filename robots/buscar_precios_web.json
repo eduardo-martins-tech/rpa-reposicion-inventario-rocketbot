@@ -251,7 +251,7 @@
               },
               {
                 "father": "execJs",
-                "command": "var libros = Array.prototype.map.call(document.querySelectorAll(\"article.product_pod\"), function (item) {\n  return {\n    titulo: item.querySelector(\"h3 a\").getAttribute(\"title\"),\n    precio: parseFloat(item.querySelector(\".price_color\").textContent.replace(/[^0-9.]/g, \"\")),\n    disponible: item.querySelector(\".availability\").textContent.replace(/\\s+/g, \" \").trim()\n  };\n});\nreturn JSON.stringify(libros);",
+                "command": "var libros = Array.prototype.map.call(document.querySelectorAll(\"article.product_pod\"), function (item) {\n  return {\n    titulo: item.querySelector(\"h3 a\").getAttribute(\"title\"),\n    precio: parseFloat(item.querySelector(\".price_color\").textContent.replace(/[^0-9.]/g, \"\")),\n    disponible: item.querySelector(\".availability\").textContent.replace(/\\s+/g, \" \").trim()\n  };\n});\nreturn JSON.stringify(libros).replace(/[\\u0080-\\uffff]/g, function (c) { return \"\\\\u\" + (\"0000\" + c.charCodeAt(0).toString(16)).slice(-4); });",
                 "index": 3,
                 "execute_debugg": 0,
                 "img": "",

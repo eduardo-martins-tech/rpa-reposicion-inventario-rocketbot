@@ -29,3 +29,6 @@ __pycache__/
 .venv/
 Thumbs.db
 ~$*.xlsx
+
+# Gravações de vídeo (arquivos grandes, ficam fora do repositório)
+videos/
